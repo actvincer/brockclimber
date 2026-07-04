@@ -1,0 +1,5 @@
+# Copy this file to local.properties and fill in the values.
+# local.properties is gitignored and must NOT be committed.
+
+# Path to your Android SDK (Android Studio fills this in automatically)
+sdk.dir=/path/to/Android/sdk

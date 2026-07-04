@@ -1,0 +1,26 @@
+package com.vincerlabs.brockclimber.ui.theme
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+
+private val LightColors = lightColorScheme(
+    primary = RailColor,
+    background = BackgroundTint
+)
+
+private val DarkColors = darkColorScheme(
+    primary = RailColor,
+    background = BackgroundTint
+)
+
+@Composable
+fun BrockClimberTheme(content: @Composable () -> Unit) {
+    val colors = if (isSystemInDarkTheme()) DarkColors else LightColors
+    MaterialTheme(
+        colorScheme = colors,
+        content = content
+    )
+}
